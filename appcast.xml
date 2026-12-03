@@ -3,6 +3,24 @@
     <channel>
         <title>Snapwise</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Thu, 03 Dec 2026 11:13:24 +0200</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in Snapwise 1.3.0</h3><ul>
+<li>Fixed: the Text tool now lets you type right away</li>
+<li>Text: five fonts, a Bold toggle, and Label or Callout backgrounds</li>
+<li>Arrows: tapered, straight or curved, double-headed, and dashed lines and shapes</li>
+<li>New Magnifier tool (M) to zoom in on small details</li>
+<li>The Highlighter snaps to text: drag across words for a clean highlight</li>
+<li>Alt Text: a screen-reader description of your screenshot, written on your Mac</li>
+<li>Each tool now remembers its own color and style</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/ranbd4/snapwise-updates/releases/download/v1.3.0/Snapwise_1.3.0.dmg" length="6111890" type="application/octet-stream" sparkle:edSignature="Zf4+iR6XIw9vlJupxcclL1Mn50i23su1CFNj5DXazu9CZer5n77pSs9RFOYOHX5tBw+Uc5pm9SrwYS6wxPe/Dw=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Mon, 23 Nov 2026 10:25:15 -0500</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -27,20 +45,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/ranbd4/snapwise-updates/releases/download/v1.1.0/Snapwise_1.1.0.dmg" length="5783302" type="application/octet-stream" sparkle:edSignature="IbXRcndXbtHFjEtA9XVYR2pqGvBMVWuCALB2ytAFnoVojl0uUhK4+RQjyYoXX4p0c4G4+TggW1ptdKZyyydvDA=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Sun, 22 Nov 2026 14:36:08 -0500</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Snapwise 1.0.1</h3><ul>
-<li>Choose what's in the menu bar menu: show, hide and reorder items in Settings › Menu.</li>
-<li>Delayed capture now counts down before you pick an area or window, so open menus and hover states get captured.</li>
-<li>Fixed the version number shown in About and used for updates.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/ranbd4/snapwise-updates/releases/download/v1.0.1/Snapwise_1.0.1.dmg" length="5680857" type="application/octet-stream" sparkle:edSignature="ygIq+i9jFmKJFrgK7I2TzoTiScbtshRmyKrnnxkIaREpiNK36zKAgOjbHx2ghHfhE4nBPa/4h87g6Z1psdGeBg=="/>
         </item>
     </channel>
 </rss>
